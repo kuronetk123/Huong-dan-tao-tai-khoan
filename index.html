@@ -152,7 +152,11 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
 
 .clip{margin:0}
 .clip video{display:block;width:100%;max-height:70vh;height:auto;background:#111;border:1px solid var(--line);border-radius:8px}
-.clip figcaption{margin-top:8px;font-size:.86rem;color:var(--muted)}
+.yt{position:relative;width:100%;padding-top:56.25%;background:#111;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.shot{margin:0}
+.shot img{display:block;width:min(100%,420px);height:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.clip figcaption,.shot figcaption{margin-top:8px;font-size:.86rem;color:var(--muted)}
 .ft{padding-block:40px 56px;color:var(--muted);font-size:.84rem}
 .ft .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -190,7 +194,7 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
 <header class="hd"><div class="w">
  <a class="brand" href="#top"><img src="logo.png" alt=""><span class="names"><b>INNOVATA</b><span>Hướng Dẫn Tạo tài khoản autodesk</span></span></a>
  <nav class="nav" aria-label="Mục lục">
-  <a href="#s1"><small>01</small><span>Vì sao</span></a><a href="#s2"><small>02</small><span>Chuẩn bị</span></a><a href="#s3"><small>03</small><span>Tạo tài khoản</span></a><a href="#s4"><small>04</small><span>Sau khi tạo</span></a><a href="#s5"><small>05</small><span>Lỗi thường gặp</span></a>
+  <a href="#s1"><small>01</small><span>Vì sao</span></a><a href="#s2"><small>02</small><span>Chuẩn bị</span></a><a href="#s3"><small>03</small><span>Tạo tài khoản</span></a><a href="#s4"><small>04</small><span>Sau khi tạo</span></a><a href="#s5"><small>05</small><span>Cài đặt</span></a><a href="#s6"><small>06</small><span>Lỗi thường gặp</span></a>
  </nav>
 </div></header>
 
@@ -278,7 +282,7 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
      <div class="gcols">
       <div><h4>Nhận mã</h4><ol class="glist"><li>Mở hộp thư của email vừa nhập.</li><li>Tìm thư từ Autodesk, xem cả mục <b>Spam / Junk</b>.</li></ol></div>
       <div><h4>Nhập mã</h4><ol class="glist"><li>Gõ <b>mã xác minh (OTP)</b> vào ô trên trang Autodesk.</li><li>Bấm <b>Next</b> để sang phần điền thông tin.</li></ol></div>
-      <div><h4>Không thấy thư</h4><ol class="glist"><li>Bấm <b>Resend</b> để gửi lại mã.</li><li>Xem lại <a href="#s5">lỗi thường gặp</a>.</li></ol></div>
+      <div><h4>Không thấy thư</h4><ol class="glist"><li>Bấm <b>Resend</b> để gửi lại mã.</li><li>Xem lại <a href="#s6">lỗi thường gặp</a>.</li></ol></div>
      </div>
     </div>
     <div class="gstep"><p class="gh"><span>Bước 3</span>Điền tên và mật khẩu</p>
@@ -350,13 +354,47 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
    <h3>Ba việc làm ngay</h3>
    <ol class="gthree"><li><b>Bật xác minh 2 bước</b><span>Vào <a href="https://profile.autodesk.com" target="_blank" rel="noopener">profile.autodesk.com</a> → Security settings, bật 2-step verification hoặc tạo passkey.</span></li><li><b>Đăng nhập phần mềm</b><span>Mở AutoCAD, Revit → Sign in with your Autodesk ID → nhập email vừa tạo.</span></li><li><b>Kiểm tra bản quyền</b><span>Vào <a href="https://manage.autodesk.com" target="_blank" rel="noopener">manage.autodesk.com</a> → Products and Services, xem phần mềm đã được gán.</span></li></ol>
    <p class="callout">Không chia sẻ mật khẩu hay mã xác minh cho ai, kể cả đồng nghiệp. Cần thêm người dùng thì mỗi người tự tạo tài khoản và nhờ quản trị viên gán bản quyền.</p>
+   <p class="d">Đã thấy Revit và Navisworks trên trang sản phẩm thì sang <a href="#s5">Cài đặt</a>.</p>
   </div>
  </div>
 </div></section>
 
 <!-- 05 -->
 <section class="sec" id="s5"><div class="w">
- <div class="side"><p class="n">05</p><h2>Lỗi thường gặp</h2><p>Bấm vào từng lỗi để xem cách xử lý.</p></div>
+ <div class="side"><p class="n">05</p><h2>Cài đặt</h2><p>Làm sau khi tài khoản đã được kích hoạt bản quyền.</p></div>
+ <div class="body">
+  <div class="sub">
+   <div class="h"><h3>Cài Revit và Navisworks 2024</h3><span>Làm lần lượt từng phần mềm</span></div>
+   <p class="d">Chưa thấy tên phần mềm trên trang thì dừng lại và báo người quản lý bản quyền. Có tên rồi mới tải.</p>
+   <figure class="clip">
+    <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/JBrjZRVPt3E?start=55" title="Video hướng dẫn cài đặt Revit và Navisworks" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <figcaption>Video hướng dẫn cài đặt, bắt đầu từ bước tải phần mềm. <a href="https://youtu.be/JBrjZRVPt3E?t=55" target="_blank" rel="noopener">Mở trên YouTube</a>.</figcaption>
+   </figure>
+   <div class="gp">
+    <div class="gstep"><p class="gh"><span>Bước 1</span>Mở trang sản phẩm</p>
+     <ol class="glist"><li>Đăng nhập bằng tài khoản Autodesk đã được kích hoạt.</li><li>Mở <a href="https://manage.autodesk.com/products/all" target="_blank" rel="noopener">manage.autodesk.com/products/all</a>.</li></ol>
+    </div>
+    <div class="gstep"><p class="gh"><span>Bước 2</span>Chọn Revit 2024 và Navisworks 2024</p>
+     <ol class="glist"><li>Tìm thẻ <b>Revit</b>. Ở ô năm, chọn <b>2024</b>. Giữ <b>Win 64</b> và <b>English</b>.</li><li>Tìm thẻ <b>Navisworks</b> (Navis), cũng chọn <b>2024</b>, <b>Win 64</b>, <b>English</b>.</li></ol>
+     <figure class="shot">
+      <img src="revit-2024.png" alt="Thẻ Revit với ô năm đang mở, 2024 được chọn, bên cạnh là Win 64, English và nút Install.">
+      <figcaption>Trên thẻ Revit, chọn 2024 rồi bấm Install.</figcaption>
+     </figure>
+    </div>
+    <div class="gstep"><p class="gh"><span>Bước 3</span>Tải bộ cài</p>
+     <ol class="glist"><li>Bấm nút <b>Install</b> trên thẻ Revit. Autodesk tải file cài về máy.</li><li>Bấm <b>Install</b> trên thẻ Navisworks để tải bộ cài thứ hai.</li></ol>
+    </div>
+    <div class="gstep"><p class="gh"><span>Bước 4</span>Để Autodesk tự cài</p>
+     <ol class="glist"><li>Khi file tải xong, bấm vào file đó.</li><li>Không đổi các lựa chọn. Để Autodesk tự cài đến khi xong.</li><li>Làm tiếp với file còn lại. Cài xong là mở được Revit và Navisworks bằng tài khoản vừa kích hoạt.</li></ol>
+    </div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- 06 -->
+<section class="sec" id="s6"><div class="w">
+ <div class="side"><p class="n">06</p><h2>Lỗi thường gặp</h2><p>Bấm vào từng lỗi để xem cách xử lý.</p></div>
  <div class="body">
   <div class="sub">
    <div class="faq">
