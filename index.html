@@ -156,6 +156,8 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .shot{margin:0}
 .shot img{display:block;width:min(100%,420px);height:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.shot.wide img{width:min(100%,720px)}
+.gstep .shot{margin-top:14px}
 .clip figcaption,.shot figcaption{margin-top:8px;font-size:.86rem;color:var(--muted)}
 .ft{padding-block:40px 56px;color:var(--muted);font-size:.84rem}
 .ft .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -194,7 +196,7 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
 <header class="hd"><div class="w">
  <a class="brand" href="#top"><img src="logo.png" alt=""><span class="names"><b>INNOVATA</b><span>Hướng Dẫn Tạo tài khoản autodesk</span></span></a>
  <nav class="nav" aria-label="Mục lục">
-  <a href="#s1"><small>01</small><span>Vì sao</span></a><a href="#s2"><small>02</small><span>Chuẩn bị</span></a><a href="#s3"><small>03</small><span>Tạo tài khoản</span></a><a href="#s4"><small>04</small><span>Sau khi tạo</span></a><a href="#s5"><small>05</small><span>Cài đặt</span></a><a href="#s6"><small>06</small><span>Lỗi thường gặp</span></a>
+  <a href="#s1"><small>01</small><span>Vì sao</span></a><a href="#s2"><small>02</small><span>Chuẩn bị</span></a><a href="#s3"><small>03</small><span>Tạo tài khoản</span></a><a href="#s4"><small>04</small><span>Đăng nhập</span></a><a href="#s5"><small>05</small><span>Cài đặt</span></a><a href="#s6"><small>06</small><span>Lỗi thường gặp</span></a>
  </nav>
 </div></header>
 
@@ -348,13 +350,35 @@ code{font:500 .84rem var(--m);background:var(--line-2);color:var(--ink);padding:
 
 <!-- 04 -->
 <section class="sec" id="s4"><div class="w">
- <div class="side"><p class="n">04</p><h2>Sau khi tạo</h2><p>Bảo vệ tài khoản và bắt đầu dùng phần mềm.</p></div>
+ <div class="side"><p class="n">04</p><h2>Đăng nhập bằng Outlook</h2><p>Dùng tài khoản Microsoft được cung cấp để vào Autodesk.</p></div>
  <div class="body">
   <div class="sub">
-   <h3>Ba việc làm ngay</h3>
-   <ol class="gthree"><li><b>Bật xác minh 2 bước</b><span>Vào <a href="https://profile.autodesk.com" target="_blank" rel="noopener">profile.autodesk.com</a> → Security settings, bật 2-step verification hoặc tạo passkey.</span></li><li><b>Đăng nhập phần mềm</b><span>Mở AutoCAD, Revit → Sign in with your Autodesk ID → nhập email vừa tạo.</span></li><li><b>Kiểm tra bản quyền</b><span>Vào <a href="https://manage.autodesk.com" target="_blank" rel="noopener">manage.autodesk.com</a> → Products and Services, xem phần mềm đã được gán.</span></li></ol>
-   <p class="callout">Không chia sẻ mật khẩu hay mã xác minh cho ai, kể cả đồng nghiệp. Cần thêm người dùng thì mỗi người tự tạo tài khoản và nhờ quản trị viên gán bản quyền.</p>
-   <p class="d">Đã thấy Revit và Navisworks trên trang sản phẩm thì sang <a href="#s5">Cài đặt</a>.</p>
+   <h3>Đăng nhập với Microsoft</h3>
+   <div class="gp">
+    <div class="gstep"><p class="gh"><span>Bước 1</span>Mở trang Autodesk và bấm Sign in</p>
+     <ol class="glist"><li>Vào <a href="https://www.autodesk.com/" target="_blank" rel="noopener">www.autodesk.com</a>.</li><li>Bấm <b>Sign in</b> ở góc trên bên phải.</li></ol>
+     <figure class="shot wide">
+      <img src="buoc-1-sign-in.png" alt="Trang chủ Autodesk, nút Sign in ở góc trên bên phải được khoanh đỏ.">
+      <figcaption>Nút Sign in nằm ở góc trên bên phải.</figcaption>
+     </figure>
+    </div>
+    <div class="gstep"><p class="gh"><span>Bước 2</span>Bấm Đăng nhập với Microsoft</p>
+     <ol class="glist"><li>Ở cửa sổ Sign in, bấm <b>Continue with Microsoft</b>.</li></ol>
+     <figure class="shot wide">
+      <img src="buoc-2-microsoft.png" alt="Cửa sổ Sign in của Autodesk, nút Continue with Microsoft được khoanh đỏ.">
+      <figcaption>Chọn Continue with Microsoft.</figcaption>
+     </figure>
+    </div>
+    <div class="gstep"><p class="gh"><span>Bước 3</span>Nhập tài khoản và mật khẩu được cung cấp</p>
+     <ol class="glist"><li>Ở trang Microsoft, nhập email và mật khẩu được cung cấp vào ô, rồi bấm <b>Tiếp theo</b>.</li><li>Nếu trang yêu cầu mã để vào, mở <a href="https://outlook.live.com/mail/" target="_blank" rel="noopener">outlook.live.com/mail</a>, lấy mã trong hộp thư và nhập vào.</li></ol>
+     <figure class="shot">
+      <img src="buoc-3-microsoft-login.jpg" alt="Trang đăng nhập Microsoft với ô email hoặc số điện thoại và nút Tiếp theo.">
+      <figcaption>Nhập tài khoản Outlook được cấp, rồi bấm Tiếp theo.</figcaption>
+     </figure>
+    </div>
+   </div>
+   <p class="callout">Dùng đúng tài khoản và mật khẩu được cấp. Giữ mật khẩu và mã xác minh cho riêng mình.</p>
+   <p class="d">Đăng nhập xong, đã thấy Revit và Navisworks trên trang sản phẩm thì sang <a href="#s5">Cài đặt</a>.</p>
   </div>
  </div>
 </div></section>
